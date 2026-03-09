@@ -1,0 +1,8 @@
+services:
+  weatherforecast-api:
+    build: .
+    image: weather-forecast-api
+    ports:
+      - "3033:3033"
+    env_file:
+      - .env
